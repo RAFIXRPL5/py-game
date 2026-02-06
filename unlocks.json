@@ -1,1 +1,9 @@
-{"hats": ["default", "secret", "crown", "cosmic"], "secret_hat": true}
+{
+    "hats": [
+        "default",
+        "secret",
+        "crown",
+        "cosmic"
+    ],
+    "secret_hat": true
+}
